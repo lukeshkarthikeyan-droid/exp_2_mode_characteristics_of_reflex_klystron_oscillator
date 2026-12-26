@@ -69,11 +69,14 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1600" height="1519" alt="image" src="https://github.com/user-attachments/assets/c57fdd4a-69b4-4a05-8281-7f4bb1d4d520" />
+
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1008" height="1330" alt="image" src="https://github.com/user-attachments/assets/db2e1d21-269d-43e5-b7fd-bc67bbf12ab7" />
+<img width="983" height="1306" alt="image" src="https://github.com/user-attachments/assets/46b8cbb4-ebd2-4301-a8d2-b3201a7d1008" />
+
 
 ## Precautions
 
@@ -89,5 +92,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
+The reflex klystron's oscillation modes were mapped across repeller voltage adjustments, showing how output power varies by mode and validating velocity modulation and electron bunching for microwave generation.
 
-*(Write your own.)*
